@@ -1,0 +1,21 @@
+.container {
+  width: 100%;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 12px 20px;
+  border-radius: 8px;
+  border: 2px solid #ffffff1f;
+  background: #307665;
+  box-shadow: 0px 0px 0px 1px rgba(10, 13, 18, 0.18) inset,
+    0px -2px 0px 0px rgba(10, 13, 18, 0.05) inset,
+    0px 1px 2px 0px rgba(10, 13, 18, 0.05);
+  text-align: center;
+  position: relative;
+  transition: 0.2s ease;
+  cursor: pointer;
+}
+.loading {
+  opacity: 0.6;
+  color: #307665;
+}

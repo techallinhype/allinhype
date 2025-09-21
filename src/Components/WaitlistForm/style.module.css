@@ -1,0 +1,22 @@
+.container {
+  max-width: 580px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 40px;
+}
+.container input {
+  max-width: 70%;
+}
+
+@media screen and (max-width: 768px) {
+  .container input {
+    max-width: 100%;
+  }
+  .container {
+    flex-direction: column;
+    margin-bottom: 15px;
+  }
+}
